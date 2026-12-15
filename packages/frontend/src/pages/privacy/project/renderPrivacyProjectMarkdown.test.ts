@@ -366,7 +366,7 @@ describe(renderPrivacyProjectMarkdown.name, () => {
     }
     expect(section).toInclude(`### ${APPROVED_LIST_COPY.removalsTitle}`)
     expect(section).toInclude(
-      'https://ethbeat.org/privacy/projects/tornado-cash#privacy-approved-list',
+      'https://ethbeat.org/projects/tornado-cash#privacy-approved-list',
     )
   })
 
